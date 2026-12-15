@@ -1,8 +1,8 @@
 window.__ModuleLoader__.load({
-  id: '@local/window-drag-zones',
+  id: 'dsh-window-drag-zones',
   factory(require) {
     /** One stylesheet per Client module revision, tagged like the shell's own CSS. */
-    const STYLE_ID = '@local/window-drag-zones/window-drag.css';
+    const STYLE_ID = 'dsh-window-drag-zones/window-drag.css';
 
     /**
      * The Windows desktop window is frameless (`titleBarStyle: 'hidden'`), so a
@@ -84,7 +84,7 @@ html[data-windows-titlebar] :is(
           for (const stale of document.querySelectorAll(selector)) stale.remove();
 
           const tag = document.createElement('style');
-          tag.dataset.plugin = '@local/window-drag-zones';
+          tag.dataset.plugin = 'dsh-window-drag-zones';
           tag.dataset.pluginCss = STYLE_ID;
           tag.textContent = CSS;
           document.head.appendChild(tag);
