@@ -35,15 +35,14 @@ window.__ModuleLoader__.load({
 html[data-windows-titlebar] [data-dragz-caption] {
   position: fixed;
   top: 0;
-  left: 0;
+  /* Start right of the sidebar toggle and the native menu host: the window
+     drag region is registered from the element's full rectangle, ignoring
+     clip-path, so a notch does not restore clicks — offset the edge instead. */
+  left: 146px;
   right: 0;
   height: var(--dsh-windows-titlebar-height, 40px);
   z-index: 1050;
   -webkit-app-region: drag;
-  /* Notch out the sidebar toggle button and the native menu host (x 0–146)
-     so their clicks fall through. The caption grip starts right of the
-     menus — everything from x 146 to the right caption buttons is draggable. */
-  clip-path: polygon(146px 0, 100% 0, 100% 100%, 146px 100%);
 }
 
 html[data-windows-titlebar] [data-window-drag],
