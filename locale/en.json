@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Window drag zones",
+    "description": "Adds window-drag surfaces to the Windows shell: the conversation header and the empty composer footer strip."
+  }
+}
